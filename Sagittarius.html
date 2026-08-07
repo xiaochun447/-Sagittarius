@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>射手座 Sagittarius 简介</title>
+    <style>
+        /* 基础重置与全局样式 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* 卡片容器 */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 1s ease-out;
+        }
+
+        /* 头部区域 */
+        .header { margin-bottom: 30px; }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #9b59b6;
+            box-shadow: 0 0 20px rgba(155, 89, 182, 0.4);
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        .avatar:hover { transform: scale(1.05); }
+        h1 { font-size: 32px; font-weight: 700; margin-bottom: 5px; letter-spacing: 2px; }
+        .en-name { font-size: 14px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 4px; }
+
+        /* 核心信息网格 */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .info-item {
+            background: rgba(255,255,255,0.05);
+            padding: 15px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+        }
+        .info-label { color: rgba(255,255,255,0.5); font-size: 11px; margin-bottom: 5px; }
+        .info-value { font-weight: 600; color: #a29bfe; }
+
+        /* 特质标签 */
+        .traits { margin-bottom: 30px; }
+        .traits h3 { font-size: 16px; margin-bottom: 12px; color: rgba(255,255,255,0.8); }
+        .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+        .tag {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            border: 1px solid rgba(155, 89, 182, 0.4);
+            color: #d6b4f5;
+            transition: all 0.3s;
+        }
+        .tag:hover { background: rgba(155, 89, 182, 0.3); border-color: #9b59b6; }
+
+        /* 描述文本 */
+        .description {
+            font-size: 14px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.75);
+            text-align: left;
+            padding: 0 10px;
+        }
+
+        /* 动画 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 480px) {
+            .info-grid { grid-template-columns: repeat(2, 1fr); }
+            .card { padding: 30px 20px; }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <img src="https://res.cloudinary.com/ddja3unok/image/upload/v1786084489/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-08-07_142646_961_tckrul.jpg" alt="射手座头像" class="avatar">
+        <h1>射手座</h1>
+        <div class="en-name">Sagittarius</div>
+    </div>
+
+    <div class="info-grid">
+        <div class="info-item">
+            <div class="info-label">日期</div>
+            <div class="info-value">11.22 - 12.21</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">元素</div>
+            <div class="info-value">🔥 火象星座</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">守护星</div>
+            <div class="info-value">♃ 木星</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">对宫星座</div>
+            <div class="info-value">♊ 双子座</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">幸运色</div>
+            <div class="info-value">紫罗兰 / 蓝</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">幸运石</div>
+            <div class="info-value">绿松石</div>
+        </div>
+    </div>
+
+    <div class="traits">
+        <h3>✨ 核心特质</h3>
+        <div class="tags">
+            <span class="tag">崇尚自由</span>
+            <span class="tag">乐观豁达</span>
+            <span class="tag">直觉敏锐</span>
+            <span class="tag">哲学思维</span>
+            <span class="tag">直率坦诚</span>
+            <span class="tag">热爱冒险</span>
+        </div>
+    </div>
+
+    <div class="description">
+        射手座是黄道十二宫的第九个星座，象征着探索、智慧与远方的召唤。他们像一支离弦的箭，永远朝着更高的目标飞去。天生乐观的他们，总能在困境中看到希望，用幽默和热情感染周围的人。<br><br>
+        作为火象星座，射手座充满生命力与好奇心，热衷于旅行、学习和跨文化交流。他们讨厌被束缚，渴望精神上的自由与成长。虽然有时显得粗心或过于直白，但那份真诚与对真理的追求，正是射手座最迷人的光芒。
+    </div>
+</div>
+
+</body>
+</html>
